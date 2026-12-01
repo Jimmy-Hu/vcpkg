@@ -89,7 +89,7 @@
       "port-version": 0
     },
     "alibabacloud-oss-cpp-sdk-v2": {
-      "baseline": "0.2.0",
+      "baseline": "0.2.1",
       "port-version": 0
     },
     "aliyun-oss-c-sdk": {
@@ -154,11 +154,11 @@
     },
     "angelscript": {
       "baseline": "2.39.0",
-      "port-version": 0
+      "port-version": 1
     },
     "angle": {
       "baseline": "chromium_7258",
-      "port-version": 2
+      "port-version": 3
     },
     "ankurvdev-embedresource": {
       "baseline": "0.0.12",
@@ -221,7 +221,7 @@
       "port-version": 0
     },
     "aravis": {
-      "baseline": "0.8.36",
+      "baseline": "0.8.37",
       "port-version": 0
     },
     "arcticdb-sparrow": {
@@ -302,7 +302,7 @@
     },
     "arrow-adbc": {
       "baseline": "23",
-      "port-version": 1
+      "port-version": 2
     },
     "arsenalgear": {
       "baseline": "2.1.1",
@@ -501,7 +501,7 @@
       "port-version": 0
     },
     "aws-c-mqtt": {
-      "baseline": "1.1.4",
+      "baseline": "1.1.5",
       "port-version": 0
     },
     "aws-c-s3": {
@@ -525,7 +525,7 @@
       "port-version": 0
     },
     "aws-sdk-cpp": {
-      "baseline": "1.11.920",
+      "baseline": "1.11.940",
       "port-version": 0
     },
     "ayush272002-dotenv": {
@@ -773,7 +773,7 @@
       "port-version": 0
     },
     "blake3": {
-      "baseline": "1.8.7",
+      "baseline": "1.8.8",
       "port-version": 0
     },
     "blas": {
@@ -809,7 +809,7 @@
       "port-version": 0
     },
     "blosc2": {
-      "baseline": "3.7.0",
+      "baseline": "3.9.0",
       "port-version": 0
     },
     "blpapi": {
@@ -2252,10 +2252,6 @@
       "baseline": "2026-07-02",
       "port-version": 0
     },
-    "crashrpt": {
-      "baseline": "1.4.3",
-      "port-version": 4
-    },
     "crc32c": {
       "baseline": "1.1.2",
       "port-version": 2
@@ -3201,7 +3197,7 @@
       "port-version": 1
     },
     "fluent-qt": {
-      "baseline": "1.12.4",
+      "baseline": "1.13.0",
       "port-version": 0
     },
     "fluidlite": {
@@ -4041,7 +4037,7 @@
       "port-version": 0
     },
     "imgui": {
-      "baseline": "1.93.0",
+      "baseline": "1.93.1",
       "port-version": 0
     },
     "imgui-node-editor": {
@@ -4113,7 +4109,7 @@
       "port-version": 0
     },
     "intel-mkl": {
-      "baseline": "2026.2.0",
+      "baseline": "2026.2.1",
       "port-version": 0
     },
     "intelrdfpmathlib": {
@@ -4313,7 +4309,7 @@
       "port-version": 1
     },
     "kalshi-cpp": {
-      "baseline": "0.9.11",
+      "baseline": "0.9.12",
       "port-version": 0
     },
     "kangaru": {
@@ -4957,7 +4953,7 @@
       "port-version": 0
     },
     "libbson": {
-      "baseline": "2.5.9",
+      "baseline": "2.5.10",
       "port-version": 0
     },
     "libcaer": {
@@ -5633,7 +5629,7 @@
       "port-version": 0
     },
     "libosdp": {
-      "baseline": "3.2.7",
+      "baseline": "3.2.11",
       "port-version": 0
     },
     "libosip2": {
@@ -6017,7 +6013,7 @@
       "port-version": 3
     },
     "libupnp": {
-      "baseline": "22.2.5",
+      "baseline": "22.2.7",
       "port-version": 0
     },
     "liburcu": {
@@ -6073,7 +6069,7 @@
       "port-version": 0
     },
     "libvips": {
-      "baseline": "8.18.7",
+      "baseline": "8.18.8",
       "port-version": 0
     },
     "libvmaf": {
@@ -6329,7 +6325,7 @@
       "port-version": 0
     },
     "live555": {
-      "baseline": "2026-09-23",
+      "baseline": "2026-11-27",
       "port-version": 0
     },
     "livepp": {
@@ -6897,7 +6893,7 @@
       "port-version": 2
     },
     "mongo-c-driver": {
-      "baseline": "2.5.9",
+      "baseline": "2.5.10",
       "port-version": 0
     },
     "mongo-cxx-driver": {
@@ -7165,7 +7161,7 @@
       "port-version": 0
     },
     "nanopb": {
-      "baseline": "0.4.9.2",
+      "baseline": "0.4.9.3",
       "port-version": 0
     },
     "nanoprintf": {
@@ -7666,7 +7662,7 @@
     },
     "openimageio": {
       "baseline": "3.2.1.2",
-      "port-version": 1
+      "port-version": 2
     },
     "openjpeg": {
       "baseline": "2.5.4",
@@ -8909,7 +8905,7 @@
       "port-version": 0
     },
     "rapidfuzz-cpp": {
-      "baseline": "3.3.3",
+      "baseline": "3.3.5",
       "port-version": 0
     },
     "rapidhash": {
@@ -9417,7 +9413,7 @@
       "port-version": 0
     },
     "sdl3-image": {
-      "baseline": "3.4.8",
+      "baseline": "3.4.10",
       "port-version": 0
     },
     "sdl3-mixer": {
@@ -9521,7 +9517,7 @@
       "port-version": 0
     },
     "shader-slang": {
-      "baseline": "2026.22.1",
+      "baseline": "2026.23",
       "port-version": 0
     },
     "shaderc": {
@@ -9593,7 +9589,7 @@
       "port-version": 0
     },
     "simdutf": {
-      "baseline": "9.5.0",
+      "baseline": "9.5.1",
       "port-version": 0
     },
     "simonbrunel-qtpromise": {
@@ -9669,7 +9665,7 @@
       "port-version": 0
     },
     "slick-perfmon": {
-      "baseline": "0.4.0",
+      "baseline": "0.5.0",
       "port-version": 0
     },
     "slick-queue": {
@@ -9910,7 +9906,7 @@
     },
     "spookyhash": {
       "baseline": "2.0.0",
-      "port-version": 0
+      "port-version": 1
     },
     "spout2": {
       "baseline": "2.007.010",
