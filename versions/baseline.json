@@ -805,7 +805,7 @@
       "port-version": 0
     },
     "blosc": {
-      "baseline": "1.21.6",
+      "baseline": "1.21.7",
       "port-version": 0
     },
     "blosc2": {
@@ -1709,7 +1709,7 @@
       "port-version": 0
     },
     "celero": {
-      "baseline": "2.11.0",
+      "baseline": "2.11.1",
       "port-version": 0
     },
     "cello": {
@@ -2397,7 +2397,7 @@
       "port-version": 0
     },
     "cwapi3d": {
-      "baseline": "32.219.1",
+      "baseline": "33.397.1",
       "port-version": 0
     },
     "cxxgraph": {
@@ -2665,7 +2665,7 @@
       "port-version": 1
     },
     "dpdk": {
-      "baseline": "26.7",
+      "baseline": "26.11",
       "port-version": 0
     },
     "dpetkov-semver": {
@@ -2733,7 +2733,7 @@
       "port-version": 0
     },
     "dv-processing": {
-      "baseline": "2.0.3",
+      "baseline": "2.1.1",
       "port-version": 0
     },
     "dxcam-cpp": {
@@ -2866,7 +2866,7 @@
     },
     "elements": {
       "baseline": "1.0.2",
-      "port-version": 0
+      "port-version": 1
     },
     "elfio": {
       "baseline": "3.12",
@@ -4309,7 +4309,7 @@
       "port-version": 1
     },
     "kalshi-cpp": {
-      "baseline": "0.9.12",
+      "baseline": "0.10.0",
       "port-version": 0
     },
     "kangaru": {
@@ -5049,7 +5049,7 @@
       "port-version": 0
     },
     "libdatachannel": {
-      "baseline": "0.24.8",
+      "baseline": "0.24.9",
       "port-version": 0
     },
     "libdatrie": {
@@ -5521,7 +5521,7 @@
       "port-version": 0
     },
     "libmupdf": {
-      "baseline": "1.28.6",
+      "baseline": "1.28.7",
       "port-version": 0
     },
     "libmypaint": {
@@ -7280,6 +7280,10 @@
       "baseline": "2.0.1",
       "port-version": 4
     },
+    "networkmanager-headers": {
+      "baseline": "1.58.1",
+      "port-version": 0
+    },
     "ng-log": {
       "baseline": "0.8.4",
       "port-version": 0
@@ -7717,8 +7721,8 @@
       "port-version": 2
     },
     "opensubdiv": {
-      "baseline": "3.5.0",
-      "port-version": 3
+      "baseline": "3.8.0",
+      "port-version": 0
     },
     "opentelemetry-cpp": {
       "baseline": "1.30.0",
@@ -8033,7 +8037,7 @@
       "port-version": 2
     },
     "pipewire": {
-      "baseline": "1.6.7",
+      "baseline": "1.6.12",
       "port-version": 0
     },
     "pistache": {
@@ -8642,7 +8646,7 @@
     },
     "qtbase": {
       "baseline": "6.12.0",
-      "port-version": 0
+      "port-version": 1
     },
     "qtcanvaspainter": {
       "baseline": "6.12.0",
@@ -8849,7 +8853,7 @@
       "port-version": 0
     },
     "quill": {
-      "baseline": "13.1.0",
+      "baseline": "14.0.0",
       "port-version": 0
     },
     "quirc": {
@@ -9357,8 +9361,8 @@
       "port-version": 0
     },
     "sdbus-cpp": {
-      "baseline": "2.3.1",
-      "port-version": 1
+      "baseline": "2.4.0",
+      "port-version": 0
     },
     "sdflib": {
       "baseline": "2025-11-03",
@@ -9405,8 +9409,8 @@
       "port-version": 0
     },
     "sdl3": {
-      "baseline": "3.4.20",
-      "port-version": 1
+      "baseline": "3.4.22",
+      "port-version": 0
     },
     "sdl3-gfx": {
       "baseline": "2.0.0",
@@ -9417,7 +9421,7 @@
       "port-version": 0
     },
     "sdl3-mixer": {
-      "baseline": "3.2.4",
+      "baseline": "3.2.6",
       "port-version": 0
     },
     "sdl3-net": {
@@ -10778,7 +10782,7 @@
     },
     "usd": {
       "baseline": "26.8",
-      "port-version": 2
+      "port-version": 3
     },
     "usearch": {
       "baseline": "2.25.3",
@@ -11685,7 +11689,7 @@
       "port-version": 0
     },
     "zxc": {
-      "baseline": "1.0.2",
+      "baseline": "1.0.3",
       "port-version": 0
     },
     "zycore": {
