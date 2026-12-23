@@ -497,7 +497,7 @@
       "port-version": 0
     },
     "aws-c-io": {
-      "baseline": "1.1.4",
+      "baseline": "1.1.5",
       "port-version": 0
     },
     "aws-c-mqtt": {
@@ -1505,11 +1505,11 @@
       "port-version": 7
     },
     "brazier-core": {
-      "baseline": "0.2.2",
+      "baseline": "0.2.3",
       "port-version": 0
     },
     "brazier-logger": {
-      "baseline": "0.1.1",
+      "baseline": "0.1.2",
       "port-version": 0
     },
     "brazier-orm": {
@@ -2133,7 +2133,7 @@
       "port-version": 5
     },
     "cpp-rotor": {
-      "baseline": "0.41",
+      "baseline": "0.42",
       "port-version": 0
     },
     "cpp-smtpclient-library": {
@@ -3074,7 +3074,7 @@
     },
     "faudio": {
       "baseline": "26.12",
-      "port-version": 0
+      "port-version": 1
     },
     "fawdlstty-libfv": {
       "baseline": "0.1.0",
@@ -3213,7 +3213,7 @@
       "port-version": 1
     },
     "fluent-qt": {
-      "baseline": "1.13.5",
+      "baseline": "1.14.0",
       "port-version": 0
     },
     "fluidlite": {
@@ -3549,7 +3549,7 @@
       "port-version": 2
     },
     "glib": {
-      "baseline": "2.90.2",
+      "baseline": "2.90.3",
       "port-version": 0
     },
     "glib-networking": {
@@ -3593,7 +3593,7 @@
       "port-version": 0
     },
     "gmmlib": {
-      "baseline": "22.10.2",
+      "baseline": "22.11.0",
       "port-version": 0
     },
     "gmp": {
@@ -3826,7 +3826,7 @@
     },
     "harfbuzz": {
       "baseline": "15.1.0",
-      "port-version": 1
+      "port-version": 2
     },
     "hash-library": {
       "baseline": "8",
@@ -4626,7 +4626,7 @@
     },
     "kguiaddons": {
       "baseline": "6.33.0",
-      "port-version": 0
+      "port-version": 1
     },
     "kholidays": {
       "baseline": "6.33.0",
@@ -4736,12 +4736,16 @@
       "baseline": "6.33.0",
       "port-version": 0
     },
+    "kpty": {
+      "baseline": "6.33.0",
+      "port-version": 0
+    },
     "kquickcharts": {
       "baseline": "6.33.0",
       "port-version": 0
     },
     "krabsetw": {
-      "baseline": "4.3.2",
+      "baseline": "4.5.0",
       "port-version": 0
     },
     "krb5": {
@@ -5041,7 +5045,7 @@
       "port-version": 0
     },
     "libcoro": {
-      "baseline": "0.16.0",
+      "baseline": "0.17.0",
       "port-version": 0
     },
     "libcorrect": {
@@ -5210,7 +5214,7 @@
     },
     "libfabric": {
       "baseline": "2.7.0",
-      "port-version": 0
+      "port-version": 1
     },
     "libffi": {
       "baseline": "3.8.2",
@@ -5645,8 +5649,8 @@
       "port-version": 1
     },
     "libopenmpt": {
-      "baseline": "0.8.7",
-      "port-version": 1
+      "baseline": "0.8.11",
+      "port-version": 0
     },
     "libopensp": {
       "baseline": "1.5.2",
@@ -5701,7 +5705,7 @@
       "port-version": 0
     },
     "libphonenumber": {
-      "baseline": "9.0.37",
+      "baseline": "9.0.46",
       "port-version": 0
     },
     "libplist": {
@@ -5889,8 +5893,8 @@
       "port-version": 2
     },
     "libsodium": {
-      "baseline": "1.0.22",
-      "port-version": 1
+      "baseline": "1.0.23",
+      "port-version": 0
     },
     "libsonic": {
       "baseline": "0.2.0",
@@ -6505,7 +6509,7 @@
       "port-version": 1
     },
     "luau": {
-      "baseline": "0.750",
+      "baseline": "0.751",
       "port-version": 0
     },
     "lunarg-vulkantools": {
@@ -6533,7 +6537,7 @@
       "port-version": 0
     },
     "lzav": {
-      "baseline": "5.17",
+      "baseline": "5.20",
       "port-version": 0
     },
     "lzfse": {
@@ -6777,7 +6781,7 @@
       "port-version": 0
     },
     "mesa": {
-      "baseline": "26.3.2",
+      "baseline": "26.3.3",
       "port-version": 0
     },
     "meschach": {
@@ -7429,8 +7433,8 @@
       "port-version": 0
     },
     "nspr": {
-      "baseline": "4.36",
-      "port-version": 1
+      "baseline": "4.41",
+      "port-version": 0
     },
     "nss": {
       "baseline": "3.113.1",
@@ -7934,7 +7938,7 @@
     },
     "pango": {
       "baseline": "1.58.0",
-      "port-version": 0
+      "port-version": 1
     },
     "pangolin": {
       "baseline": "0.9.5",
@@ -8342,7 +8346,7 @@
     },
     "protobuf-c": {
       "baseline": "1.5.2",
-      "port-version": 1
+      "port-version": 2
     },
     "protopuf": {
       "baseline": "3.1.0",
@@ -9217,7 +9221,7 @@
       "port-version": 0
     },
     "robotraconteur": {
-      "baseline": "1.3.2",
+      "baseline": "1.4.0",
       "port-version": 0
     },
     "robotraconteur-companion": {
@@ -9469,7 +9473,7 @@
       "port-version": 0
     },
     "sdl3": {
-      "baseline": "3.4.22",
+      "baseline": "3.5.2",
       "port-version": 0
     },
     "sdl3-gfx": {
@@ -9490,7 +9494,7 @@
     },
     "sdl3-shadercross": {
       "baseline": "3.0.0-preview2",
-      "port-version": 0
+      "port-version": 1
     },
     "sdl3-ttf": {
       "baseline": "3.2.2",
@@ -9661,7 +9665,7 @@
       "port-version": 0
     },
     "simdutf": {
-      "baseline": "9.5.1",
+      "baseline": "9.6.0",
       "port-version": 0
     },
     "simonbrunel-qtpromise": {
@@ -10641,7 +10645,7 @@
       "port-version": 0
     },
     "tomlplusplus": {
-      "baseline": "3.5.1",
+      "baseline": "3.5.2",
       "port-version": 0
     },
     "tomsolver": {
